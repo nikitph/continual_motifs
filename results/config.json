@@ -1,0 +1,13 @@
+{
+  "batch_size": 64,
+  "buffer_per_domain": 130,
+  "epochs": 9,
+  "ewc_lambda": 4.0,
+  "lr": 0.055,
+  "n_probe": 120,
+  "n_test": 320,
+  "n_train": 650,
+  "out_dir": "results",
+  "replay_n": 220,
+  "seeds": 20
+}

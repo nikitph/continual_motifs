@@ -1,0 +1,6 @@
+{
+  "dim": 24,
+  "out_dir": "results",
+  "seed": 7,
+  "trials": 1000
+}
